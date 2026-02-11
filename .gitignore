@@ -1,0 +1,18 @@
+# Ignore compiled binaries
+*.exe
+*.res
+*.rc
+resource.res
+resource.rc
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local settings
+.vscode/
+
+# Environment settings
+.env
+.azure/
+node_modules/
